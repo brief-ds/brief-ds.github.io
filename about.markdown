@@ -4,14 +4,13 @@ title: Our interests
 permalink: /about/
 ---
 
-## lean hardware
-RISC-V is a family of [open instruction sets](/2025/08/11/first-riscv64-program.html) for microprocessors. The [V extension](/2025/10/31/rv64-v.html) is for vector operations, underpinning signal processing, machine learning and AI. There are [open designs of implementation](https://github.com/pulp-platform) for the V extension that run at about one watt.
+Brief Solutions Ltd has roots in large data set mining, is also interested in developing power-efficient hardware and software.
 
-## lean software
-[micrograd](https://github.com/brief-ds/micrograd) is a 500-line machine learning library. It is [easy](/2025/09/25/tensorflow-mlx.html) to learn and innovate with, yet competitive in performance. It paves the way for [simplifying attention-based models](/2026/02/10/roadmap-att.html).
-
-## generic causal prediction
-We developed a [generic approach](https://patents.google.com/patent/US11893069B2/en) to identify causal predictors first for a prediction target, then make verifiable probabilistic prediction. One embodiment is Time Series Terminal [https://tsterm.com](https://tsterm.com). The engine behind can be configured with data from any domain: agriculture, climate, etc.
+* [Time Series Terminal](https://tsterm.com) computes causally predictive factors and makes verifiable predictions
+* [micrograd](https://github.com/brief-ds/micrograd) a 500-line autodifferentiation library for training artificial neural networks
+* a [vector processor](/2025/10/31/rv64-v.html) scalable from within one watt
+* a Unix-like operating system much smaller and cleaner than Linux
+* [simpler attention mechanism](/2026/02/10/roadmap-att.html) costing less in compute
 
 ## references
 Introduction to RISC-V, [/2025/08/11/first-riscv64-program.html](/2025/08/11/first-riscv64-program.html)
