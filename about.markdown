@@ -7,7 +7,7 @@ permalink: /about/
 Brief Solutions Ltd has roots in large data set mining, is also interested in developing power-efficient hardware and software.
 
 * [Time Series Terminal](https://tsterm.com) computes causally predictive factors and makes verifiable predictions
-* [micrograd](https://github.com/brief-ds/micrograd) a 500-line autodifferentiation library for training artificial neural networks
+* [micrograd](/2025/09/25/micrograd.html) a 500-line autodifferentiation library for training artificial neural networks
 * a [vector processor](/2025/10/31/rvv.html) scalable from within one watt
 * a Unix-like operating system much smaller and cleaner than Linux
 * [simpler attention mechanism](/2026/02/10/roadmap-att.html) costing less in compute
@@ -25,8 +25,8 @@ Platform, method, and system for a search engine of time series data, [United St
 
 Time Series Terminal, [https://tsterm.com](https://tsterm.com)
 
-The V extension for vector operations, [/2025/10/31/rvv.html](/2025/10/31/rvv.html)
-
 TensorFlow, Apple's MLX and our micrograd, [/2025/09/25/micrograd.html](/2025/09/25/micrograd.html)
+
+The V extension for vector operations, [/2025/10/31/rvv.html](/2025/10/31/rvv.html)
 
 A roadmap to a simple attention mechanism, [/2026/02/10/roadmap-att.html](/2026/02/10/roadmap-att.html)
