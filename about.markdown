@@ -9,7 +9,7 @@ Brief Solutions Ltd has roots in large data set mining, is also interested in de
 * [Time Series Terminal](https://tsterm.com) computes causally predictive factors and makes verifiable predictions
 * [micrograd](/2025/09/25/micrograd.html) a 500-line autodifferentiation library for training artificial neural networks
 * a [vector processor](/2025/10/31/rvv.html) scalable from within one watt
-* a Unix-like operating system much smaller and cleaner than Linux
+* a Unix-like operating system
 * [simpler attention mechanism](/2026/02/10/roadmap-att.html) costing less in compute
 
 ## references
